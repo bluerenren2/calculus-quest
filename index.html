@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ee">
+  <meta name="description" content="高数远征：把极限、导数和积分变成一场可玩的冒险。免费、无需登录的高等数学闯关游戏。">
+  <title>高数远征 · Calculus Quest</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="questions.js" defer></script>
+  <script src="engine.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="./" aria-label="高数远征首页"><span class="brand-icon">∫</span><span>高数远征<small>CALCULUS QUEST</small></span></a>
+    <div class="side-caption">你的探索空间</div>
+    <nav aria-label="主导航">
+      <button class="nav-item active" data-view="map"><span>⌘</span>冒险地图<span class="nav-dot"></span></button>
+      <button class="nav-item" data-view="notes"><span>▤</span>知识手册</button>
+      <button class="nav-item" data-view="review"><span>↻</span>错题营地<span class="review-count">0</span></button>
+      <button class="nav-item" data-view="achievements"><span>◇</span>成就徽章</button>
+    </nav>
+    <div class="side-card"><span class="side-spark">✦</span><strong>每一步，都算数。</strong><p>抽象的公式，也可以是<br>通往新世界的钥匙。</p><div class="tiny-curve"><svg viewBox="0 0 160 42" aria-hidden="true"><path d="M0 39 Q45 39 64 25 T110 19 T160 2"/></svg></div></div>
+    <div class="side-bottom"><span class="avatar">探</span><div><strong>新晋探索者</strong><small id="rank">Lv.1 · 好奇心启程</small></div><span class="online-dot"></span></div>
+  </aside>
+  <div class="page">
+    <header class="topbar"><div class="breadcrumb">探索空间 <span>/</span> <strong id="page-name">冒险地图</strong></div><div class="top-stats"><span title="累计经验值">✦ <b id="xp">0</b> <small>XP</small></span><span title="已获得星星">★ <b id="stars">0</b></span><button id="help" class="icon-button" aria-label="游戏说明">?</button></div></header>
+    <main id="content"></main>
+    <footer><span>让数学发生，而不只是被记住。</span><span>高等数学 · 上册 <i>✦</i> 自由探索，无需登录</span></footer>
+  </div>
+  <dialog id="game-dialog" aria-labelledby="game-title"><div id="game-content"></div></dialog>
+  <dialog id="info-dialog"><div id="info-content"></div><button class="primary" id="close-info">知道了</button></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

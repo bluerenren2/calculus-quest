@@ -1,0 +1,11 @@
+{
+  "name": "calculus-quest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "高数远征：高等数学上册互动闯关游戏",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test tests/engine.test.cjs"
+  },
+  "engines": {"node": ">=20"}
+}
