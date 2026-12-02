@@ -1,7 +1,7 @@
 'use strict';
-const RELEASE='20261202-pixel2';
+const RELEASE='20261202-realm1';
 const CACHE='calculus-quest-'+RELEASE;
-const FILES=['./','index.html','style.css?v='+RELEASE,'loader.js?v='+RELEASE,'questions.js?v='+RELEASE,'engine.js?v='+RELEASE,'pixel.js?v='+RELEASE,'app.js?v='+RELEASE,'icon.svg','quest-pixel.woff2'];
+const FILES=['./','index.html','style.css?v='+RELEASE,'loader.js?v='+RELEASE,'questions.js?v='+RELEASE,'engine.js?v='+RELEASE,'realm.js?v='+RELEASE,'progress.js?v='+RELEASE,'app.js?v='+RELEASE,'icon.svg'];
 /* addAll is atomic: a partially downloaded release never replaces a working cache. */
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES);await self.skipWaiting();})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('calculus-quest-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})()));

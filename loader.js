@@ -1,9 +1,9 @@
 'use strict';
 /* Load in dependency order. Retry only failed downloads, never executed scripts. */
 (async function boot(){
-  const release='20261202-pixel2';
+  const release='20261202-realm1';
   const message=document.getElementById('boot-message');
-  const scripts=['questions.js','engine.js','pixel.js','app.js'];
+  const scripts=['questions.js','engine.js','realm.js','progress.js','app.js'];
   function loadScript(file,attempt){return new Promise((resolve,reject)=>{
     const script=document.createElement('script');
     script.src=file+'?v='+release+(attempt?'&retry='+attempt:'');
