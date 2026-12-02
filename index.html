@@ -8,11 +8,8 @@
   <title>高数远征 · 像素冒险篇</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="preload" href="quest-pixel.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="questions.js" defer></script>
-  <script src="engine.js" defer></script>
-  <script src="pixel.js" defer></script>
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261202-pixel2">
+  <script src="loader.js?v=20261202-pixel2" defer onerror="document.getElementById('boot-message').textContent='连接暂时中断，游戏入口未能下载。请检查网络后重试。'"></script>
 </head>
 <body>
   <header class="site-header">
@@ -27,6 +24,12 @@
   </header>
   <div class="page">
     <div class="topbar"><div class="breadcrumb">PLAYER 01 <span>/</span> <strong id="page-name">冒险地图</strong></div><div class="top-stats"><span title="累计经验值">EXP <b id="xp">0</b></span><span title="已获得星星">★ <b id="stars">0</b><small> / 36</small></span><span class="save-status"><i></i>本地存档</span></div></div>
+    <section id="boot-status" role="status" style="max-width:620px;margin:50px auto;padding:28px;background:#fff9e8;border:3px solid #293045;color:#293045;font:14px/1.9 monospace">
+      <strong style="font-size:21px">正在准备像素世界…</strong>
+      <p id="boot-message">正在读取游戏资源。首次打开需要连接网络，之后可离线游玩。</p>
+      <button type="button" onclick="location.reload()" style="margin-top:14px;padding:10px 20px;background:#cf6a42;color:#fff9e8;border:2px solid #724536;cursor:pointer">重新加载</button>
+      <noscript><p>请开启浏览器 JavaScript，才能进入游戏。</p></noscript>
+    </section>
     <main id="content"></main>
     <footer><span>CALCULUS QUEST <i>✦</i> 用知识，打通下一关。</span><span>高等数学上册 · 原创像素冒险 <span class="footer-tag">PRESS START TO LEARN</span></span></footer>
   </div>
