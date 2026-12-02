@@ -16,13 +16,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check app.js && node --check questions.js && node --check engine.js && node --check pixel.js && node --check loader.js && node --check service-worker.js
+      - run: node --check app.js && node --check questions.js && node --check engine.js && node --check realm.js && node --check progress.js && node --check loader.js && node --check service-worker.js
       - run: node --test
       - name: Prepare static site
         run: |
           mkdir _site
-          cp index.html style.css app.js engine.js questions.js pixel.js loader.js service-worker.js icon.svg .nojekyll _site/
-          cp quest-pixel.woff2 FONT-LICENSE*.txt _site/
+          cp index.html style.css app.js engine.js questions.js realm.js progress.js loader.js service-worker.js icon.svg .nojekyll _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
