@@ -1,1 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="18" fill="#e66e3f"/><text x="22" y="47" fill="white" font-family="Georgia" font-size="49">∫</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges"><path fill="#202b43" d="M0 0h64v64H0z"/><path fill="#e7bc5c" d="M8 8h48v48H8z"/><path fill="#f6dc98" d="M8 8h48v4H12v44H8z"/><path fill="#ab8043" d="M52 12h4v44H12v-4h40z"/><path fill="#26334a" d="M32 16h12v4H32v16h-4v12H16v-4h12V28h4z"/></svg>
