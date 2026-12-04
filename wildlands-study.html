@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263d2b">
+  <title>蛮荒大陆 · 石堡样板 | 高数远征</title>
+  <meta name="description" content="高数远征蛮荒大陆美术样板：圆形石堡、红色战旗、原木与破边卷轴。">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="forest-study.css?v=20261204-study1">
+  <link rel="stylesheet" href="wildlands-study.css?v=20261204-wild1">
+  <script src="forest-study.js?v=20261204-study1" defer></script>
+</head>
+<body class="wildlands">
+  <header class="page-heading"><a href="./" class="brand"><span class="brand-shield">∫</span><span>高数远征<small>CHRONICLES OF CALCULUS</small></span></a><span class="study-tag">蛮荒大陆 · 样板Ⅱ</span><a class="back-link" href="forest-study.html">对比上一版 <span>↗</span></a></header>
+  <main>
+    <section class="campaign" aria-label="蛮荒大陆石堡样板">
+      <aside class="wood-panel">
+        <div class="chapter-mark"><img class="wild-totem" src="art/wild-totem.svg?v=20261204-wild1" alt="兽骨与獠牙组成的边境徽记" width="180" height="140"><small>THE WILDLANDS</small><h1>蛮荒大陆</h1><p>向荒野，举起你的战旗。</p></div>
+        <div class="chapter-divider"><i></i><span>◆</span><i></i></div>
+        <nav class="trail-menu" aria-label="森林关卡"><button class="trail-button selected" data-trail="0" aria-pressed="true"><span class="trail-seal">Ⅰ</span><span>沿海哨塔<small>无限接近</small></span><b>›</b></button><button class="trail-button" data-trail="1" aria-pressed="false"><span class="trail-seal">Ⅱ</span><span>溪桥石堡<small>穿过迷雾</small></span><b>›</b></button><button class="trail-button" data-trail="2" aria-pressed="false"><span class="trail-seal boss-seal">♜</span><span>古树遗迹<small>森林守门人</small></span><b>›</b></button></nav>
+        <div class="field-note"><span>❦</span><p>穿过潮汐与密林，<br>寻找无限接近的答案。</p><small>点选城堡，沿小径探索。</small></div>
+        <a class="return-scroll" href="./">返回远征大厅 <span>↗</span></a>
+      </aside>
+      <div class="map-area">
+        <div class="map-top"><div class="map-title"><span>⚜</span><div><h2>边境远征图</h2><small>THE UNTAMED FRONTIER</small></div></div><div class="map-counter"><b>★</b><span id="star-total">0</span><small>/ 9</small></div></div>
+        <div class="map-viewport" id="map-viewport"><div class="map-canvas" id="map-canvas">
+          <img class="forest-image" src="art/wildlands-map.svg?v=20261204-wild1" width="1440" height="912" alt="森林海岛上的三座矮胖圆形碉堡，带粗大垛口与红色战旗，沿密林、溪流和高地的小径连接。" draggable="false">
+          <span class="place-name sea-name">潮汐海岸<small>THE TIDAL SHORE</small></span><span class="place-name woods-name">翡翠密林</span><span class="place-name grove-name">先民高地</span>
+          <button class="map-node selected" data-node="0" style="--x:29.3%;--y:71.7%" aria-label="沿海哨塔，无限接近" aria-pressed="true"><span class="selection-ring"></span><span class="node-marker">1–1</span><span class="node-stars" aria-label="尚未通关"><i>★</i><i>★</i><i>★</i></span></button>
+          <button class="map-node" data-node="1" style="--x:66.8%;--y:56.4%" aria-label="溪桥石堡，穿过迷雾" aria-pressed="false"><span class="selection-ring"></span><span class="node-marker">1–2</span><span class="node-stars" aria-label="尚未通关"><i>★</i><i>★</i><i>★</i></span></button>
+          <button class="map-node boss-node" data-node="2" style="--x:72%;--y:32.8%" aria-label="古树遗迹，森林守门人，首领关" aria-pressed="false"><span class="selection-ring"></span><span class="node-marker">1–3 <b>♜</b></span><span class="node-stars" aria-label="尚未通关"><i>★</i><i>★</i><i>★</i></span></button>
+          <div class="map-tip"><span>❧</span>知识所至，前路渐明。</div>
+        </div></div>
+        <div class="map-controls"><span><i></i>三座石堡 · 一段远征</span><button id="zoom-map" aria-pressed="false">⊕ 放大地图</button></div>
+      </div>
+    </section>
+    <section class="quest-panel" aria-labelledby="quest-title"><div class="quest-sketch"><img id="quest-crop" src="art/wildlands-map.svg?v=20261204-wild1" alt="沿海哨塔局部" width="1440" height="912"><span id="quest-type">探索关卡</span></div><div class="quest-copy"><p class="eyebrow" id="quest-code">第一幕 · 1–1</p><h2 id="quest-title">沿海哨塔</h2><p id="quest-story">海风带来一封没有终点的信。从哨塔出发，学会观察函数无限接近时的方向。</p><div class="quest-tags"><span id="quest-topic">极限的直观意义</span><span id="quest-enemy">小兵挑战</span><span>最高三星</span></div></div><div class="quest-action"><button class="play-button" id="try-question">试一题 <span>➜</span></button><p>本页为美术试玩，<br>练习不计入远征成绩。</p></div></section>
+    <section class="study-notes" aria-label="本次美术调整"><div><span>01</span><p><strong>厚重的圆形石堡</strong>粗大垛口、风化砖石、红旗。</p></div><div><span>02</span><p><strong>粗犷的原木界面</strong>劈裂木纹、粗绳、铁钉。</p></div><div><span>03</span><p><strong>破边的冒险卷轴</strong>厚纸、折痕与獠牙徽记。</p></div></section>
+  </main>
+  <footer><span>CALCULUS QUEST <i>✦</i> THE WILDLANDS · ART STUDY II</span><span>蛮荒大陆样板 · 原创石堡与边境界面。</span></footer>
+  <dialog id="study-dialog" aria-labelledby="challenge-title"><div class="dialog-head"><div><small>WOODLAND CHALLENGE</small><h2 id="challenge-title">沿海哨塔 · 知识试炼</h2></div><button id="close-challenge" aria-label="关闭知识试炼">×</button></div><div class="challenge-scene"><img src="art/wildlands-map.svg?v=20261204-wild1" alt="森林远征地图"><div><span id="challenge-mode">小兵遭遇</span><strong>理解，就是你的力量。</strong></div></div><div class="question-body"><p class="eyebrow">一题热身 · 不计入存档</p><h3 id="question-prompt">当 x 趋近 2 时，x + 1 的极限是多少？</h3><div id="question-options" class="question-options"></div><p id="question-feedback" role="status"></p><button id="question-again" hidden>再试一次</button></div></dialog>
+</body>
+</html>
