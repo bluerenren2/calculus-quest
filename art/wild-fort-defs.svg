@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-72 -145 144 185" fill="none">
+<defs>
+  <g id="round-fort">
+    <ellipse cx="8" cy="28" rx="61" ry="15" fill="#153b2d" opacity=".35"/>
+    <path d="M-55 20L-48 4L-40-43L-42-68Q-23-86 7-82Q33-85 44-66L41-42L51 5L57 20Q5 48-55 20Z" fill="#65727a" stroke="#25333b" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M-40-55L-46 3L-50 17L-29 28L-18 4L-14-62Z" fill="#acb3ab"/>
+    <path d="M-14-63L-18 4L-29 28L3 33L18 5L16-64Z" fill="#8e9b98"/>
+    <path d="M17-64L19 1L10 34L35 29L51 18L45-3L38-61Z" fill="#495765"/>
+    <path d="M-51 17L-35 9L-16 15L5 11L25 17L48 10L56 20Q8 43-54 21Z" fill="#3d4e59" stroke="#293e43" stroke-width="2"/>
+    <path d="M-49 13L-39 7L-26 9L-21 17L-36 21L-49 18ZM-13 14L4 11L12 19L1 24L-15 22ZM24 16L40 11L48 15L44 22L30 26Z" fill="#7c8b8b"/>
+    <path d="M-36-51L-22-55L-18-44L-26-36L-40-38ZM-13-54L3-53L6-41L-5-37L-18-41ZM15-52L31-57L36-44L27-38L12-41ZM-42-25L-31-30L-20-23L-23-11L-43-9ZM-16-29L-3-32L7-23L4-12L-10-10L-20-17ZM14-30L30-34L37-21L34-12L20-10L10-18ZM-44 0L-31-6L-19-1L-23 12L-39 9ZM-15-1L-4-7L10-2L11 10L-1 15L-16 11ZM23-3L39-9L45 4L36 11L21 9Z" fill="#6c7a81" stroke="#3c505a" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-34-48L-26-50M-11-50L-4-48M19-48L27-49M-38-22L-32-24M-12-25L-5-27M19-25L26-27M-39 0L-34-2M-11 2L-4 1M28 1L35-2" stroke="#cad0b9" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-36-42L-30-43M-4-42L2-44M21-16L29-18M-33 5L-27 4M2 7L7 5M33 5L39 3" stroke="#4e6268" stroke-width="1.7"/>
+    <path d="M-48-66Q-44-85-16-90L-9-83L6-88L28-83L36-88Q48-82 50-66L43-53Q4-39-44-54Z" fill="#7b8787" stroke="#273a42" stroke-width="4"/>
+    <ellipse cx="2" cy="-68" rx="34" ry="13" fill="#283943" stroke="#4c5c64" stroke-width="3"/>
+    <path d="M-39-69L-44-83L-43-96L-30-99L-28-84L-17-86L-18-100L-4-102L-2-87L9-87L10-103L24-101L23-86L34-82L37-96L48-91L47-78L41-66L40-58L27-55L24-68L13-65L14-52L-1-51L-2-65L-14-65L-16-53L-30-56L-29-70Z" fill="#667782" stroke="#263b45" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-42-93L-32-95L-31-85L-39-82M-16-96L-6-98L-5-86L-14-86M13-99L21-97L20-87L12-87M39-92L46-89L44-81L36-79" fill="#b0b8ab"/>
+    <path d="M-37-62L-30-60M-23-78L-17-77M-9-57L-3-55M17-58L24-60M35-73L41-74" stroke="#a1ada8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-2-93L-1-141" stroke="#4a3c2d" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M0-140Q17-148 36-137L30-126L35-117Q17-125 0-119Z" fill="#b93f30" stroke="#5b3028" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M3-138Q16-142 30-136L25-130Q13-134 3-129Z" fill="#e97845"/>
+    <path d="M1-119L9-121L12-118" stroke="#e29250" stroke-width="1.5"/>
+    <path d="M-4 20L-3 9Q2 1 7 8L9 21Z" fill="#273b40" stroke="#b2b590" stroke-width="2"/>
+    <path d="M-29-58L-29-49M28-58L29-49" stroke="#22373e" stroke-width="4"/>
+    <path d="M-45 10L-52 15L-47 21L-37 21L-36 15M31 24L43 19L47 24L36 29" fill="#697e3c" stroke="#3b5733" stroke-width="1.8"/>
+    <path d="M-44 13L-48 17M37 22L43 21" stroke="#a3af4f" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <symbol id="watchtower" viewBox="-72 -145 144 185"><use href="#round-fort"/></symbol>
+  <symbol id="riverkeep" viewBox="-72 -145 144 185"><use href="#round-fort"/><path d="M-46 6Q0 24 47 7" stroke="#384c4c" stroke-width="7"/><path d="M-46 4Q0 22 47 5" stroke="#bd9b60" stroke-width="4" stroke-dasharray="3 2"/><path d="M-44 3L-43 13M44 3L44 12" stroke="#675739" stroke-width="3"/></symbol>
+  <symbol id="grovegate" viewBox="-72 -145 144 185"><use href="#round-fort"/><path d="M-47 12Q-62 6-61-11Q-52 3-42 2L-39 17M46 13Q65 4 61-14Q53 2 41 3L38 19" fill="#dfce9a" stroke="#4c4c36" stroke-width="3" stroke-linejoin="round"/><path d="M-9-79L-8-90L-3-94L6-92L11-85L8-77L3-77L3-72L-4-72L-4-78Z" fill="#e5d6a3" stroke="#334347" stroke-width="2"/><path d="M-5-85L-1-83M4-84L7-86" stroke="#344447" stroke-width="2.5"/></symbol>
+</defs>
+<use href="#round-fort"/>
+</svg>

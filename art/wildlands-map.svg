@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="912" viewBox="0 0 1200 760" fill="none">
+<title>蛮荒大陆 · 潮汐边境</title>
+<desc>原创森林地图美术样区。三座矮胖圆形石堡、红色战旗和三段远征路线，环绕浓密森林、分层岩壁与一条瀑布。</desc>
+<defs>
+  <path id="land" d="M104 577Q90 544 115 506L131 464L112 433L130 386L164 365L157 324L191 292L200 254L254 232L270 193L332 180L360 139L420 139L452 116L502 135L557 116L601 137L662 117L700 142L746 131L781 105L824 117L852 94L907 119L951 117L974 148L1020 164L1018 205L1055 232L1044 273L1070 301L1046 344L1081 382L1062 422L1071 464L1037 489L1049 534L1003 556L989 601L941 611L913 642L849 647L819 676L758 666L716 695L658 681L605 701L553 680L499 696L461 675L401 680L361 651L301 657L272 628L219 626L197 601L142 600Z"/>
+  <clipPath id="ground"><use href="#land"/></clipPath>
+  <pattern id="sea-strokes" width="158" height="119" patternUnits="userSpaceOnUse"><path d="M11 20q15 6 28-1M96 81q15 5 27-2M39 106l9-2M129 32l7-1" stroke="#71b8a7" stroke-width="2" opacity=".2" stroke-linecap="round"/></pattern>
+  <symbol id="oak" viewBox="-45 -100 95 117">
+    <ellipse cx="7" cy="9" rx="34" ry="9" fill="#173b30" opacity=".3"/>
+    <path d="M-8-36L-10 7L-19 13L-3 11L5 3L14 12L24 11L11 2L8-41Z" fill="#65452d" stroke="#273c2a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-3-33L-3 5L4 1L7-30M-7-12L-17-23M7-21L19-30" stroke="#a07739" stroke-width="3"/>
+    <path d="M-30-29Q-46-33-38-49Q-49-64-33-73Q-34-92-14-92Q-5-104 9-94Q26-99 32-81Q48-81 46-63Q55-47 40-39Q40-22 24-24Q12-15 2-26Q-15-16-24-29Z" fill="#244c2f" stroke="#203b2a" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M-33-48Q-41-63-27-66Q-30-82-12-82Q-3-95 9-84Q27-91 27-73Q44-72 37-57Q46-43 29-39Q18-27 7-38Q-8-26-16-41Q-29-33-33-48Z" fill="#56833b"/>
+    <path d="M-29-63Q-28-80-12-79Q-2-91 8-79Q21-86 24-70L13-65L8-72L0-63L-10-70L-16-60Z" fill="#8fa84a"/>
+    <path d="M-36-53L-25-58L-16-51L-9-54L-3-43L-16-41L-22-47L-30-43ZM10-45L20-53L33-51L28-40L19-35Z" fill="#73963f"/>
+    <path d="M-24-70L-18-73M-6-81L1-83M13-75L17-72M-29-45L-25-42M18-47L23-49" stroke="#b5ba5a" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M-21-33L-12-35M7-30L15-28M33-43L36-48" stroke="#1d492e" stroke-width="2.5"/>
+  </symbol>
+  <symbol id="elm" viewBox="-47 -92 99 110">
+    <ellipse cx="7" cy="10" rx="35" ry="10" fill="#173c30" opacity=".32"/>
+    <path d="M-5-35L-10 6L-20 14L-5 13L4 7L17 14L25 12L10 3L8-40Z" fill="#745034" stroke="#283d2b" stroke-width="3"/>
+    <path d="M0-26L-2 7M5-10L14-17" stroke="#bb8b49" stroke-width="3"/>
+    <path d="M-34-26Q-48-35-39-48Q-49-65-28-68Q-24-88-5-80Q11-99 24-78Q46-81 43-60Q57-49 43-37Q43-17 24-24Q8-11-5-24Q-23-15-26-28Z" fill="#20543a" stroke="#193e2c" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M-36-48Q-40-59-23-59Q-20-78-4-68Q10-87 22-67Q37-72 35-54Q48-45 32-38L16-32L5-39L-11-32L-18-42L-29-37Z" fill="#3f8c49"/>
+    <path d="M-24-60Q-19-74-5-65Q7-82 19-65L28-64L24-54L10-56L3-49L-9-55L-19-51Z" fill="#73ac53"/>
+    <path d="M-36-40L-24-44L-16-36L-21-29L-32-32M14-38L25-45L37-43L27-32L20-30" fill="#4c9c4b"/>
+    <path d="M-15-62L-8-63M6-68L13-66M-30-40L-26-41M24-38L30-40" stroke="#aac866" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="pine" viewBox="-36 -116 78 133">
+    <ellipse cx="7" cy="10" rx="28" ry="8" fill="#153e33" opacity=".3"/>
+    <path d="M-4-25L-5 12L5 14L7-28" fill="#735033" stroke="#273e2e" stroke-width="3"/>
+    <path d="M0-111L-20-76L-12-78L-29-48L-18-51L-34-17L-20-21L-33-2L-12 5L0-1L13 7L38-2L24-24L33-21L19-50L28-48L12-78L19-76Z" fill="#214c38" stroke="#1d3c2f" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-1-102L-15-77L-6-80L-21-50L-8-56L-25-19L-11-25L-23-4L-2-10L6-4L2-28L10-22L4-54L9-51L3-83Z" fill="#4b7d45"/>
+    <path d="M-2-96L-10-80L-3-83L-6-72L1-76L2-90M-16-49L-7-52L-4-42L-12-43M-19-15L-7-20L-3-10" fill="#83a354"/>
+    <path d="M11-64L16-55M14-36L20-24M14-8L25-6" stroke="#35683f" stroke-width="2.5"/>
+  </symbol>
+  <symbol id="boulder" viewBox="-42 -43 90 70">
+    <ellipse cx="9" cy="19" rx="37" ry="9" fill="#173a32" opacity=".3"/>
+    <path d="M-39 7L-29-21L-9-37L14-35L37-17L44 10L22 23L-9 21Z" fill="#647361" stroke="#2c433b" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M-36 5L-26-18L-8-32L12-31L7-12L-8-8L-13 6Z" fill="#a0aa7b"/>
+    <path d="M7-12L15-31L35-15L39 7L20 19L8 12Z" fill="#485b54"/>
+    <path d="M-7-31L-2-18L-8-8M-28-6L-15-12M13 6L25 2L32 8" stroke="#344e43" stroke-width="2"/>
+    <path d="M-28-20L-19-24L-8-23L-3-16L-14-15L-20-10L-32-9Z" fill="#6e8845"/>
+    <path d="M-25-21L-18-22L-12-19" stroke="#a6b45a" stroke-width="2.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="shrub" viewBox="-34 -35 70 51">
+    <ellipse cx="4" cy="10" rx="30" ry="7" fill="#183d2c" opacity=".28"/>
+    <path d="M-30 3Q-37-13-23-17Q-24-31-10-28Q2-41 12-25Q27-30 29-15Q43-8 28 4L10 8L-7 5L-23 9Z" fill="#356438" stroke="#24472d" stroke-width="2.8"/>
+    <path d="M-27-9Q-20-21-12-17Q-3-34 9-19Q20-24 24-11L10-10L1-4L-10-10L-17-5Z" fill="#6d9d42"/>
+    <path d="M-16-17L-10-19M0-24L5-21" stroke="#a7bc5c" stroke-width="2.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="fern" viewBox="-20 -32 45 45"><path d="M0 10Q-13-3-17-1Q-13-10-3 0Q-8-20-16-21Q-3-24 2-3Q2-30 10-31Q16-21 8-2Q17-20 24-14Q26-8 9 7Z" fill="#638d40" stroke="#355a31" stroke-width="1.7" stroke-linejoin="round"/><path d="M3 9L8-21M1 5L-9-14M8 6L19-10" stroke="#9ab256" stroke-width="1.5"/></symbol>
+  <symbol id="mushrooms" viewBox="-24 -24 49 42"><path d="M-12-4L-13 12L-5 13L-7-5M9-8L7 15L16 15L15-8" fill="#e1c38e" stroke="#604b2e" stroke-width="1.8"/><path d="M-23-3Q-21-22-8-20Q3-18 4-4Q-6 3-23-3ZM0-8Q3-27 16-24Q29-21 26-7Q13-1 0-8Z" fill="#b96036" stroke="#5e3a27" stroke-width="2"/><path d="M-18-10L-13-14M7-15L11-20M17-13L21-12" stroke="#f4d093" stroke-width="3" stroke-linecap="round"/></symbol>
+
+  <g id="round-fort">
+    <ellipse cx="8" cy="28" rx="61" ry="15" fill="#153b2d" opacity=".35"/>
+    <path d="M-55 20L-48 4L-40-43L-42-68Q-23-86 7-82Q33-85 44-66L41-42L51 5L57 20Q5 48-55 20Z" fill="#65727a" stroke="#25333b" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M-40-55L-46 3L-50 17L-29 28L-18 4L-14-62Z" fill="#acb3ab"/>
+    <path d="M-14-63L-18 4L-29 28L3 33L18 5L16-64Z" fill="#8e9b98"/>
+    <path d="M17-64L19 1L10 34L35 29L51 18L45-3L38-61Z" fill="#495765"/>
+    <path d="M-51 17L-35 9L-16 15L5 11L25 17L48 10L56 20Q8 43-54 21Z" fill="#3d4e59" stroke="#293e43" stroke-width="2"/>
+    <path d="M-49 13L-39 7L-26 9L-21 17L-36 21L-49 18ZM-13 14L4 11L12 19L1 24L-15 22ZM24 16L40 11L48 15L44 22L30 26Z" fill="#7c8b8b"/>
+    <path d="M-36-51L-22-55L-18-44L-26-36L-40-38ZM-13-54L3-53L6-41L-5-37L-18-41ZM15-52L31-57L36-44L27-38L12-41ZM-42-25L-31-30L-20-23L-23-11L-43-9ZM-16-29L-3-32L7-23L4-12L-10-10L-20-17ZM14-30L30-34L37-21L34-12L20-10L10-18ZM-44 0L-31-6L-19-1L-23 12L-39 9ZM-15-1L-4-7L10-2L11 10L-1 15L-16 11ZM23-3L39-9L45 4L36 11L21 9Z" fill="#6c7a81" stroke="#3c505a" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-34-48L-26-50M-11-50L-4-48M19-48L27-49M-38-22L-32-24M-12-25L-5-27M19-25L26-27M-39 0L-34-2M-11 2L-4 1M28 1L35-2" stroke="#cad0b9" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-36-42L-30-43M-4-42L2-44M21-16L29-18M-33 5L-27 4M2 7L7 5M33 5L39 3" stroke="#4e6268" stroke-width="1.7"/>
+    <path d="M-48-66Q-44-85-16-90L-9-83L6-88L28-83L36-88Q48-82 50-66L43-53Q4-39-44-54Z" fill="#7b8787" stroke="#273a42" stroke-width="4"/>
+    <ellipse cx="2" cy="-68" rx="34" ry="13" fill="#283943" stroke="#4c5c64" stroke-width="3"/>
+    <path d="M-39-69L-44-83L-43-96L-30-99L-28-84L-17-86L-18-100L-4-102L-2-87L9-87L10-103L24-101L23-86L34-82L37-96L48-91L47-78L41-66L40-58L27-55L24-68L13-65L14-52L-1-51L-2-65L-14-65L-16-53L-30-56L-29-70Z" fill="#667782" stroke="#263b45" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-42-93L-32-95L-31-85L-39-82M-16-96L-6-98L-5-86L-14-86M13-99L21-97L20-87L12-87M39-92L46-89L44-81L36-79" fill="#b0b8ab"/>
+    <path d="M-37-62L-30-60M-23-78L-17-77M-9-57L-3-55M17-58L24-60M35-73L41-74" stroke="#a1ada8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-2-93L-1-141" stroke="#4a3c2d" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M0-140Q17-148 36-137L30-126L35-117Q17-125 0-119Z" fill="#b93f30" stroke="#5b3028" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M3-138Q16-142 30-136L25-130Q13-134 3-129Z" fill="#e97845"/>
+    <path d="M1-119L9-121L12-118" stroke="#e29250" stroke-width="1.5"/>
+    <path d="M-4 20L-3 9Q2 1 7 8L9 21Z" fill="#273b40" stroke="#b2b590" stroke-width="2"/>
+    <path d="M-29-58L-29-49M28-58L29-49" stroke="#22373e" stroke-width="4"/>
+    <path d="M-45 10L-52 15L-47 21L-37 21L-36 15M31 24L43 19L47 24L36 29" fill="#697e3c" stroke="#3b5733" stroke-width="1.8"/>
+    <path d="M-44 13L-48 17M37 22L43 21" stroke="#a3af4f" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <symbol id="watchtower" viewBox="-72 -145 144 185"><use href="#round-fort"/></symbol>
+  <symbol id="riverkeep" viewBox="-72 -145 144 185"><use href="#round-fort"/><path d="M-46 6Q0 24 47 7" stroke="#384c4c" stroke-width="7"/><path d="M-46 4Q0 22 47 5" stroke="#bd9b60" stroke-width="4" stroke-dasharray="3 2"/><path d="M-44 3L-43 13M44 3L44 12" stroke="#675739" stroke-width="3"/></symbol>
+  <symbol id="grovegate" viewBox="-72 -145 144 185"><use href="#round-fort"/><path d="M-47 12Q-62 6-61-11Q-52 3-42 2L-39 17M46 13Q65 4 61-14Q53 2 41 3L38 19" fill="#dfce9a" stroke="#4c4c36" stroke-width="3" stroke-linejoin="round"/><path d="M-9-79L-8-90L-3-94L6-92L11-85L8-77L3-77L3-72L-4-72L-4-78Z" fill="#e5d6a3" stroke="#334347" stroke-width="2"/><path d="M-5-85L-1-83M4-84L7-86" stroke="#344447" stroke-width="2.5"/></symbol>
+
+</defs>
+<!-- Flat painted planes, with a consistent warm upper-left light. -->
+<path fill="#1d6878" d="M0 0H1200V760H0Z"/>
+<path d="M0 157Q213 60 386 86Q746-32 1200 44V680Q925 723 833 760H0Z" fill="#247e89"/>
+<path d="M0 393Q118 268 301 260Q525 130 774 180Q1027 217 1200 110V760H0Z" fill="#288892"/>
+<path d="M0 0H1200V760H0Z" fill="url(#sea-strokes)"/>
+<use href="#land" transform="translate(1 16)" stroke="#61b5aa" stroke-width="53" opacity=".3"/>
+<use href="#land" transform="translate(1 13)" stroke="#7cc5b3" stroke-width="22" opacity=".35"/>
+<use href="#land" transform="translate(0 30)" fill="#344f4a" stroke="#254b47" stroke-width="5"/>
+<!-- Exposed shoreline rock strata. -->
+<path d="M219 626L229 655L272 658L301 687L361 681L401 710L461 705L499 726L553 710L605 731L658 711L716 725L758 696L819 706L849 677L913 672L941 641L989 631L1003 586L1049 564L1037 519L1071 494L1062 452L1081 412L1046 374L1070 331L1044 303L1055 262" fill="#435e54" stroke="#294b45" stroke-width="4" stroke-linejoin="round"/>
+<path d="M279 641L288 660L309 668L332 660L343 674L365 667M425 683L443 695L461 686L487 710M575 690L595 713L621 709M685 686L706 708L727 695M808 678L821 691L846 664M929 635L950 623L957 610M1013 565L1026 552L1021 539" stroke="#718777" stroke-width="7" stroke-linejoin="round"/>
+<path d="M322 657L324 681M398 678L405 700M540 693L544 711M647 700L650 716M762 676L771 694M902 654L906 671M985 594L990 612" stroke="#223f3c" stroke-width="3"/>
+<use href="#land" fill="#698b48" stroke="#2f5136" stroke-width="5"/>
+<g clip-path="url(#ground)">
+  <path d="M75 400Q149 342 247 407Q324 427 389 539Q444 619 545 666L452 730H49Z" fill="#bdb26a"/>
+  <path d="M92 499Q192 434 252 487Q278 536 369 569Q404 620 486 661L369 730H73Z" fill="#d3bc78"/>
+  <path d="M103 548Q138 518 191 518L218 553L208 586L273 605L305 646L370 667L293 694L123 620Z" fill="#e4c98a"/>
+  <path d="M167 295Q238 228 391 231Q518 146 673 222L829 357L735 539Q510 572 389 454Q242 475 167 295Z" fill="#82a04e"/>
+  <path d="M298 272Q393 219 458 248Q524 270 603 237Q646 222 677 255Q558 346 392 326Z" fill="#9caf58"/>
+  <path d="M493 569Q646 598 771 527Q929 462 1067 512L1031 641L717 715L527 690Z" fill="#537944"/>
+  <path d="M218 347Q329 305 437 364L544 468L481 541L345 470L257 438Z" fill="#a1ad58"/>
+  <!-- The high grove is a true second terrain level. -->
+  <path d="M644 193L710 169L760 151L790 123L830 138L863 117L911 140L952 139L983 171L1009 192L1001 231L1027 255L1008 292L1025 320L1009 360L967 373L938 397L896 389L861 407L817 394L779 405L749 384L707 381L677 354L648 345L650 310L623 292L634 254L614 224Z" fill="#5a6e59" stroke="#314a3b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M645 180L708 157L758 139L790 111L830 126L863 105L911 128L952 127L983 159L1009 180L1001 219L1027 243L1008 280L1025 308L1009 339L967 352L938 376L896 368L861 386L817 373L779 384L749 363L707 360L677 333L648 324L650 289L623 271L634 233L614 203Z" fill="#a9ad76" stroke="#3d543c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M645 180L708 157L758 139L790 111L830 126L863 105L911 128L952 127L983 159L1009 180L1001 219L1027 243L1008 280L1025 308L1009 319L963 330L937 352L899 344L861 359L818 349L781 362L752 341L710 337L682 310L653 301L655 267L630 250L639 217L621 199Z" fill="#77934f"/>
+  <path d="M663 192L720 174L779 145L815 155L856 137L910 151L956 150L987 179L976 202L943 192L913 209L869 191L832 209L787 199L740 220L691 208L650 224Z" fill="#9eac60"/>
+  <path d="M652 302L672 307L681 324L710 337L716 357M751 343L755 363M783 362L787 380M819 350L827 372M862 361L866 384M900 345L906 367M940 352L944 373M970 331L977 349" stroke="#53684e" stroke-width="5"/>
+  <path d="M658 300L675 305M701 333L717 335M795 358L808 353M881 355L894 349M948 345L957 338" stroke="#d0c18c" stroke-width="3" stroke-linecap="round"/>
+  <!-- Stream cut and waterfall, moving from grove to the lower coast. -->
+  <path d="M740 169Q700 188 708 225Q714 254 691 279L678 309L673 351Q650 378 650 404Q656 449 611 470Q568 486 579 524Q595 558 553 578Q502 602 491 653" stroke="#2f665b" stroke-width="39" stroke-linecap="round"/>
+  <path d="M740 169Q700 188 708 225Q714 254 691 279L678 309L673 351Q650 378 650 404Q656 449 611 470Q568 486 579 524Q595 558 553 578Q502 602 491 653" stroke="#65b2a2" stroke-width="27" stroke-linecap="round"/>
+  <path d="M739 165Q699 188 705 226Q711 254 687 279L674 308L669 350Q646 379 646 404Q650 443 608 466Q564 485 574 523" stroke="#a6d3b2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M663 308L660 345L665 363L681 358L689 345L691 319L687 310Z" fill="#bbe0c6" stroke="#649d89" stroke-width="2"/><path d="M670 310L669 349M681 314L677 350" stroke="#e5edd2" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="674" cy="365" rx="27" ry="10" fill="#93c7ac"/><path d="M651 366L665 369L681 367L693 361" stroke="#d3e3c0" stroke-width="3" stroke-linecap="round"/>
+  <!-- Main campaign route. -->
+  <path d="M213 621Q238 573 290 577Q349 590 355 544Q366 493 417 485Q465 471 490 441Q518 416 568 424L646 422Q684 421 721 448Q759 477 795 441Q840 407 865 358Q890 310 862 250" stroke="#60793b" stroke-width="46" stroke-linecap="round"/>
+  <path d="M213 621Q238 573 290 577Q349 590 355 544Q366 493 417 485Q465 471 490 441Q518 416 568 424L646 422Q684 421 721 448Q759 477 795 441Q840 407 865 358Q890 310 862 250" stroke="#b7a763" stroke-width="35" stroke-linecap="round"/>
+  <path d="M213 615Q237 568 289 571Q342 582 350 539Q363 489 413 480Q460 466 486 437Q518 411 568 418L647 416Q685 415 725 443Q761 472 791 436Q837 403 860 354Q885 307 858 250" stroke="#dfc58a" stroke-width="25" stroke-linecap="round"/>
+  <path d="M243 583L251 578M281 574L290 575M333 567L339 559M365 509L370 501M404 482L412 481M449 465L456 461M495 433L503 430M542 421L551 422M698 433L706 437M744 453L753 453M798 427L803 421M838 375L843 367M868 320L870 311M868 275L865 266" stroke="#f0dfad" stroke-width="3" stroke-linecap="round"/>
+  <path d="M289 590L298 591M380 494L390 491M510 414L520 412M758 469L766 467M828 396L834 387" stroke="#9b914f" stroke-width="2" stroke-linecap="round"/>
+</g>
+<!-- Sparse ridges and light on the upper-left surface. -->
+<path d="M217 300L240 282L263 280M364 214L380 205L403 207M480 182L496 177L507 181M436 589L446 594L458 591M929 568L942 562L956 563" stroke="#b3be6c" stroke-width="3" stroke-linecap="round"/>
+<!-- Back grove. Every cluster is placed to frame the route. -->
+<use href="#pine" x="547" y="86" width="65" height="111"/><use href="#oak" x="461" y="86" width="91" height="112"/><use href="#elm" x="376" y="77" width="103" height="114"/>
+<use href="#pine" x="333" y="112" width="62" height="106"/><use href="#elm" x="273" y="135" width="99" height="110"/><use href="#oak" x="211" y="168" width="100" height="123"/>
+<use href="#oak" x="496" y="129" width="97" height="119"/><use href="#elm" x="425" y="142" width="102" height="113"/><use href="#oak" x="350" y="149" width="98" height="121"/>
+<use href="#pine" x="593" y="127" width="63" height="107"/><use href="#elm" x="538" y="166" width="93" height="104"/><use href="#pine" x="473" y="192" width="64" height="110"/>
+<use href="#oak" x="287" y="194" width="102" height="126"/><use href="#elm" x="179" y="222" width="93" height="103"/>
+<!-- Cliff-top pines and broken ancient pillars. -->
+<use href="#pine" x="718" y="72" width="72" height="123"/><use href="#pine" x="766" y="54" width="65" height="111"/>
+<use href="#oak" x="883" y="74" width="93" height="115"/><use href="#elm" x="944" y="111" width="80" height="89"/>
+<use href="#pine" x="959" y="176" width="63" height="108"/><use href="#shrub" x="930" y="265" width="59" height="43"/>
+<path d="M909 302L911 252L923 247L934 254L932 303L922 308Z" fill="#9caa7a" stroke="#40573e" stroke-width="3"/><path d="M916 255L920 301M922 267L930 270" stroke="#d0ca92" stroke-width="2"/><path d="M910 251L914 243L928 243L934 254L922 259Z" fill="#c6c493" stroke="#53664b" stroke-width="2.5"/>
+<path d="M744 308L739 286L747 277L759 282L766 309L756 315Z" fill="#9aa476" stroke="#455b41" stroke-width="2.5"/><path d="M746 286L754 306" stroke="#d4cb94" stroke-width="3"/>
+<!-- Mossy rock shoulder, left of the crossing. -->
+<use href="#boulder" x="505" y="278" width="121" height="94"/><use href="#boulder" x="562" y="330" width="94" height="73"/>
+<use href="#pine" x="584" y="225" width="75" height="128"/><use href="#elm" x="493" y="237" width="92" height="102"/>
+<use href="#shrub" x="467" y="327" width="75" height="55"/><use href="#fern" x="531" y="371" width="29" height="29"/>
+<!-- Western forest, low trees reveal the path. -->
+<use href="#elm" x="130" y="277" width="93" height="103"/><use href="#oak" x="207" y="272" width="102" height="126"/>
+<use href="#oak" x="283" y="274" width="112" height="138"/><use href="#elm" x="366" y="253" width="103" height="115"/>
+<use href="#elm" x="405" y="309" width="97" height="108"/><use href="#oak" x="322" y="329" width="92" height="113"/>
+<use href="#oak" x="153" y="339" width="105" height="129"/><use href="#elm" x="239" y="349" width="100" height="111"/>
+<use href="#shrub" x="318" y="431" width="65" height="48"/><use href="#boulder" x="135" y="442" width="83" height="65"/>
+<use href="#shrub" x="184" y="474" width="69" height="50"/><use href="#fern" x="254" y="465" width="33" height="33"/>
+<!-- Worn but functional plank bridge. -->
+<path d="M607 414L664 407L674 434L615 444Z" fill="#5c482c" stroke="#354832" stroke-width="4" stroke-linejoin="round"/>
+<path d="M610 412L668 407L678 435L618 445Z" fill="#9b7841" stroke="#58492c" stroke-width="2.5"/>
+<path d="M617 413L626 440M627 411L636 438M638 410L646 437M649 409L657 435M659 408L668 434" stroke="#dec082" stroke-width="7"/>
+<path d="M609 410L617 443M670 407L679 438" stroke="#53452d" stroke-width="3"/>
+<path d="M608 402L607 424M670 397L673 420M614 436L617 454M675 430L678 448M608 405Q640 411 671 401M615 440Q648 445 677 433" stroke="#695333" stroke-width="3" stroke-linecap="round"/>
+<!-- Southern forest edge; these silhouettes are larger in the foreground. -->
+<use href="#pine" x="963" y="355" width="84" height="143"/><use href="#oak" x="895" y="400" width="111" height="137"/>
+<use href="#elm" x="962" y="450" width="95" height="106"/><use href="#boulder" x="859" y="502" width="96" height="75"/>
+<use href="#oak" x="777" y="482" width="107" height="132"/><use href="#elm" x="864" y="537" width="108" height="120"/>
+<use href="#elm" x="697" y="515" width="108" height="120"/><use href="#pine" x="637" y="516" width="78" height="133"/>
+<use href="#oak" x="570" y="559" width="105" height="129"/><use href="#oak" x="755" y="577" width="116" height="143"/>
+<use href="#shrub" x="880" y="636" width="78" height="57"/><use href="#boulder" x="961" y="562" width="87" height="68"/>
+<use href="#shrub" x="645" y="657" width="77" height="56"/><use href="#elm" x="456" y="535" width="100" height="111"/>
+<use href="#oak" x="365" y="575" width="116" height="143"/><use href="#shrub" x="510" y="652" width="73" height="53"/>
+<!-- Squat round forts: common silhouette, rope and tusk variants. -->
+<ellipse cx="350" cy="549" rx="62" ry="21" fill="#a7a15a"/>
+<path d="M298 552L307 544M314 565L325 568M377 568L388 564M397 549L405 545" stroke="#7f8d44" stroke-width="3" stroke-linecap="round"/>
+<use href="#watchtower" x="278" y="407" width="144" height="185"/>
+<ellipse cx="801" cy="447" rx="75" ry="24" fill="#b3ac66"/>
+<use href="#riverkeep" x="728" y="302" width="144" height="185"/>
+<path d="M736 445L746 450M821 459L833 456M860 442L870 435" stroke="#829047" stroke-width="3" stroke-linecap="round"/>
+<use href="#grovegate" x="792" y="105" width="144" height="185"/>
+<!-- Cloth tent, supply crates, signposts and plants add a lived-in scale. -->
+<path d="M253 538L248 512L260 493L289 522L290 541Z" fill="#a45b36" stroke="#674328" stroke-width="2.5"/><path d="M260 493L277 509L274 540L253 538Z" fill="#e1ba7b" stroke="#795731" stroke-width="2"/><path d="M261 507L256 535L268 536Z" fill="#685136"/><path d="M247 516L238 541M287 525L297 544" stroke="#9e8b58" stroke-width="2"/>
+<path d="M277 554V542L292 539L300 546V557L286 561Z" fill="#a2824d" stroke="#625336" stroke-width="2"/><path d="M278 543L287 549L299 547M287 549V560M281 553L291 544" stroke="#d0b17b" stroke-width="1.8"/>
+<path d="M450 429L445 466L452 469L456 430" fill="#7c5934" stroke="#4c492c" stroke-width="2.5"/><path d="M434 420L463 419L475 428L461 435L431 434Z" fill="#b38b4f" stroke="#5e4c2e" stroke-width="2.5"/><path d="M439 425L459 425" stroke="#d7b875" stroke-width="2"/><path d="M442 428L450 427L446 431" fill="#795e35"/>
+<use href="#fern" x="398" y="450" width="35" height="35"/><use href="#fern" x="683" y="476" width="31" height="31"/><use href="#mushrooms" x="427" y="391" width="38" height="33"/><use href="#mushrooms" x="851" y="535" width="38" height="33"/>
+<path d="M275 414L280 409L285 413M279 411V421M412 541L417 537L422 540M417 539V548M726 256L731 251L736 255M731 253V263M937 473L942 469L947 473M943 471V480" stroke="#365c32" stroke-width="2" stroke-linecap="round"/>
+<path d="M199 478l4-10 5 9m187 86 4-10 5 9m296-35 4-9 5 8m217 43 3-9 5 8M538 271l4-10 5 9" stroke="#a4b665" stroke-width="2" stroke-linecap="round"/>
+<g fill="#dfc56e"><circle cx="405" cy="479" r="2"/><circle cx="411" cy="474" r="1.7"/><circle cx="710" cy="491" r="2"/><circle cx="718" cy="487" r="2"/><circle cx="891" cy="579" r="2.3"/><circle cx="883" cy="583" r="1.6"/></g>
+<!-- Old jetty, small fishing boat and shoreline foam. -->
+<g transform="translate(183 588) rotate(21)"><path d="M0 0H29V87H0Z" fill="#705335" stroke="#3e4732" stroke-width="3"/><path d="M-5 7H34M-5 23H34M-5 39H34M-5 55H34M-5 71H34M-5 86H34" stroke="#c39b62" stroke-width="8"/><path d="M-4 1V91M33 1V91" stroke="#59462d" stroke-width="3"/><path d="M1 7H24M3 39H28M-1 70H25" stroke="#e4bc7c" stroke-width="2"/></g>
+<g transform="translate(126 644) rotate(-18)"><ellipse cx="0" cy="9" rx="18" ry="34" fill="#1c5861"/><path d="M0-31Q-21-10-13 17L0 32L13 17Q23-9 0-31Z" fill="#875d38" stroke="#344b3c" stroke-width="3"/><path d="M0-23Q-14-6-8 14L0 23L8 14Q15-6 0-23Z" fill="#4a513c"/><path d="M-11-2H12M-10 12H11" stroke="#c0965e" stroke-width="4"/><path d="M-25-9L23 21" stroke="#d1b073" stroke-width="3"/><path d="M19 17L31 24L28 29L16 22Z" fill="#d1b073"/></g>
+<path d="M97 532Q91 558 114 582M244 650L259 655L275 653M326 681L339 677L351 679M482 713L496 718L512 714M712 727L724 718M927 668L941 659M1041 552L1050 540" stroke="#a1d0b3" stroke-width="3" stroke-linecap="round"/>
+<use href="#boulder" x="68" y="529" width="53" height="41"/><use href="#boulder" x="277" y="674" width="54" height="42"/><use href="#boulder" x="1027" y="581" width="71" height="55"/><use href="#boulder" x="994" y="664" width="54" height="42"/>
+<path d="M74 190L83 183L92 190M94 197L101 192L108 197M1098 130L1108 122L1118 129" stroke="#194f61" stroke-width="3" stroke-linecap="round"/>
+<!-- A small compass mark belongs to the map, not the interface. -->
+<g transform="translate(1102 656)" opacity=".62"><circle r="41" stroke="#8abbab" stroke-width="1.5"/><circle r="35" stroke="#8abbab" stroke-width=".7"/><path d="M0-36L8-8L34 0L8 8L0 36L-8 8L-34 0L-8-8Z" fill="#8abbab" opacity=".4"/><path d="M0-30L6 0L0 30L-6 0Z" fill="#c7d8b1"/><path d="M0-30L0 30L-6 0Z" fill="#315e60"/><path d="M-4-53V-44M4-53V-44M-4-53L4-44" stroke="#bbd1af" stroke-width="1.7"/></g>
+</svg>
