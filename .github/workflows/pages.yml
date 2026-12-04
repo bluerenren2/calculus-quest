@@ -24,8 +24,10 @@ jobs:
           mkdir _site
           cp index.html style.css app.js engine.js questions.js realm.js progress.js loader.js service-worker.js icon.svg .nojekyll _site/
           cp forest-study.html forest-study.css forest-study.js _site/
+          cp wildlands-study.html wildlands-study.css _site/
           mkdir _site/art
           cp art/forest-study.svg _site/art/
+          cp art/wildlands-map.svg art/wild-wood.svg art/wild-scroll.svg art/wild-frame.svg art/wild-totem.svg _site/art/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
